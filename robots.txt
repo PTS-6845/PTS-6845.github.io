@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pts-6845.github.io/sitemap.xml
